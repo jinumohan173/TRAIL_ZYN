@@ -1,0 +1,261 @@
+Command: C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe C:\esp\v6.1.1\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 D:\Trail_link\TRAIL_ZYN\ESP32_Primary\build\ESP32_Primary.elf D:\Trail_link\TRAIL_ZYN\ESP32_Primary\build\bootloader\bootloader.elf -m 'C:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe' 'C:\esp\v6.1.1\esp-idf\tools\idf.py' '-p' 'COM3' --force-color
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6100
+load:0x40078000,len:15776
+ho 0 tail 12 room 4
+load:0x40080400,len:3944
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec 31 2026 12:02:06[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (30) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (34) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (50) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (57) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (63) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (70) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=08acch ( 35532) map[0m
+[0;32mI (90) esp_image: segment 1: paddr=00018af4 vaddr=3ffb0000 size=02b0ch ( 11020) load[0m
+[0;32mI (95) esp_image: segment 2: paddr=0001b608 vaddr=40080000 size=04a10h ( 18960) load[0m
+[0;32mI (103) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=0c9c0h ( 51648) map[0m
+[0;32mI (121) esp_image: segment 4: paddr=0002c9e8 vaddr=40084a10 size=062c8h ( 25288) load[0m
+[0;32mI (132) esp_image: segment 5: paddr=00032cb8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (138) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (146) cpu_start: Multicore app[0m
+[0;32mI (154) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (154) cpu_start: Pro cpu start user code[0m
+[0;32mI (154) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (156) app_init: Application information:[0m
+[0;32mI (160) app_init: Project name:     ESP32_Primary[0m
+[0;32mI (164) app_init: App version:      b8e3636[0m
+[0;32mI (168) app_init: Compile time:     Dec 31 2026 12:01:12[0m
+[0;32mI (173) app_init: ELF file SHA256:  19c254fd5...[0m
+[0;32mI (177) app_init: ESP-IDF:          v6.1.1[0m
+[0;32mI (181) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (185) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (189) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (193) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (199) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (204) heap_init: At 3FFB3548 len 0002CAB8 (178 KiB): DRAM[0m
+[0;32mI (209) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (215) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (220) heap_init: At 4008ACD8 len 00015328 (84 KiB): IRAM[0m
+[0;33mW (227) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (239) spi_flash: detected chip: generic[0m
+[0;32mI (242) spi_flash: flash io: dio[0m
+[0;33mW (245) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (259) main_task: Started on CPU0[0m
+[0;32mI (259) main_task: Calling app_main()[0m
+[0;32mI (259) TRAIL_LINK: ================================[0m
+[0;32mI (269) TRAIL_LINK: ZYNEX VENTURES[0m
+[0;32mI (269) TRAIL_LINK: TRAIL-LINK Lighting Controller[0m
+[0;32mI (269) TRAIL_LINK: Firmware Version: 0.0.1[0m
+[0;32mI (279) TRAIL_LINK: Primary MCU: ESP32[0m
+[0;32mI (279) TRAIL_LINK: System Initialization Complete[0m
+[0;32mI (279) TRAIL_LINK: ================================[0m
+[0;32mI (289) TRAIL_LINK: System Heartbeat: 0[0m
+[0;32mI (1289) TRAIL_LINK: System Heartbeat: 1[0m
+[0;32mI (2289) TRAIL_LINK: System Heartbeat: 2[0m
+[0;32mI (3289) TRAIL_LINK: System Heartbeat: 3[0m
+[0;32mI (4289) TRAIL_LINK: System Heartbeat: 4[0m
+[0;32mI (5289) TRAIL_LINK: System Heartbeat: 5[0m
+[0;32mI (6289) TRAIL_LINK: System Heartbeat: 6[0m
+[0;32mI (7289) TRAIL_LINK: System Heartbeat: 7[0m
+[0;32mI (8289) TRAIL_LINK: System Heartbeat: 8[0m
+[0;32mI (9289) TRAIL_LINK: System Heartbeat: 9[0m
+[0;32mI (10289) TRAIL_LINK: System Heartbeat: 10[0m
+[0;32mI (11289) TRAIL_LINK: System Heartbeat: 11[0m
+[0;32mI (12289) TRAIL_LINK: System Heartbeat: 12[0m
+[0;32mI (13289) TRAIL_LINK: System Heartbeat: 13[0m
+[0;32mI (14289) TRAIL_LINK: System Heartbeat: 14[0m
+[0;32mI (15289) TRAIL_LINK: System Heartbeat: 15[0m
+[0;32mI (16289) TRAIL_LINK: System Heartbeat: 16[0m
+[0;32mI (17289) TRAIL_LINK: System Heartbeat: 17[0m
+[0;32mI (18289) TRAIL_LINK: System Heartbeat: 18[0m
+[0;32mI (19289) TRAIL_LINK: System Heartbeat: 19[0m
+[0;32mI (20289) TRAIL_LINK: System Heartbeat: 20[0m
+[0;32mI (21289) TRAIL_LINK: System Heartbeat: 21[0m
+[0;32mI (22289) TRAIL_LINK: System Heartbeat: 22[0m
+[0;32mI (23289) TRAIL_LINK: System Heartbeat: 23[0m
+[0;32mI (24289) TRAIL_LINK: System Heartbeat: 24[0m
+[0;32mI (25289) TRAIL_LINK: System Heartbeat: 25[0m
+[0;32mI (26289) TRAIL_LINK: System Heartbeat: 26[0m
+[0;32mI (27289) TRAIL_LINK: System Heartbeat: 27[0m
+[0;32mI (28289) TRAIL_LINK: System Heartbeat: 28[0m
+[0;32mI (29289) TRAIL_LINK: System Heartbeat: 29[0m
+[0;32mI (30289) TRAIL_LINK: System Heartbeat: 30[0m
+[0;32mI (31289) TRAIL_LINK: System Heartbeat: 31[0m
+[0;32mI (32289) TRAIL_LINK: System Heartbeat: 32[0m
+[0;32mI (33289) TRAIL_LINK: System Heartbeat: 33[0m
+[0;32mI (34289) TRAIL_LINK: System Heartbeat: 34[0m
+[0;32mI (35289) TRAIL_LINK: System Heartbeat: 35[0m
+[0;32mI (36289) TRAIL_LINK: System Heartbeat: 36[0m
+[0;32mI (37289) TRAIL_LINK: System Heartbeat: 37[0m
+[0;32mI (38289) TRAIL_LINK: System Heartbeat: 38[0m
+[0;32mI (39289) TRAIL_LINK: System Heartbeat: 39[0m
+[0;32mI (40289) TRAIL_LINK: System Heartbeat: 40[0m
+[0;32mI (41289) TRAIL_LINK: System Heartbeat: 41[0m
+[0;32mI (42289) TRAIL_LINK: System Heartbeat: 42[0m
+���������������������������������������������������������������� (43289) TRAIL_LINK: System Heartbeat: 43
+[0;32mI (44289) TRAIL_LINK: System Heartbeat: 44[0m
+[0;32mI (45289) TRAIL_LINK: System Heartbeat: 45[0m
+[0;32mI (46289) TRAIL_LINK: System Heartbeat: 46[0m
+[0;32mI (47289) TRAIL_LINK: System Heartbeat: 47[0m
+[0;32mI (48289) TRAIL_LINK: System Heartbeat: 48[0m
+[0;32mI (49289) TRAIL_LINK: System Heartbeat: 49[0m
+[0;32mI (50289) TRAIL_LINK: System Heartbeat: 50[0m
+[0;32mI (51289) TRAIL_LINK: System Heartbeat: 51[0m
+[0;32mI (52289) TRAIL_LINK: System Heartbeat: 52[0m
+[0;32mI (53289) TRAIL_LINK: System Heartbeat: 53[0m
+[0;32mI (54289) TRAIL_LINK: System Heartbeat: 54[0m
+[0;32mI (55289) TRAIL_LINK: System Heartbeat: 55[0m
+[0;32mI (56289) TRAIL_LINK: System Heartbeat: 56[0m
+[0;32mI (57289) TRAIL_LINK: System Heartbeat: 57[0m
+[0;32mI (58289) TRAIL_LINK: System Heartbeat: 58[0m
+[0;32mI (59289) TRAIL_LINK: System Heartbeat: 59[0m
+[0;32mI (60289) TRAIL_LINK: System Heartbeat: 60[0m
+[0;32mI (61289) TRAIL_LINK: System Heartbeat: 61[0m
+[0;32mI (62289) TRAIL_LINK: System Heartbeat: 62[0m
+[0;32mI (63289) TRAIL_LINK: System Heartbeat: 63[0m
+[0;32mI (64289) TRAIL_LINK: System Heartbeat: 64[0m
+[0;32mI (65289) TRAIL_LINK: System Heartbeat: 65[0m
+[0;32mI (66289) TRAIL_LINK: System Heartbeat: 66[0m
+[0;32mI (67289) TRAIL_LINK: System Heartbeat: 67[0m
+[0;32mI (68289) TRAIL_LINK: System Heartbeat: 68[0m
+[0;32mI (69289) TRAIL_LINK: System Heartbeat: 69[0m
+[0;32mI (70289) TRAIL_LINK: System Heartbeat: 70[0m
+[0;32mI (71289) TRAIL_LINK: System Heartbeat: 71[0m
+[0;32mI (72289) TRAIL_LINK: System Heartbeat: 72[0m
+[0;32mI (73289) TRAIL_LINK: System Heartbeat: 73[0m
+[0;32mI (74289) TRAIL_LINK: System Heartbeat: 74[0m
+[0;32mI (75289) TRAIL_LINK: System Heartbeat: 75[0m
+[0;32mI (76289) TRAIL_LINK: System Heartbeat: 76[0m
+[0;32mI (77289) TRAIL_LINK: System Heartbeat: 77[0m
+[0;32mI (78289) TRAIL_LINK: System Heartbeat: 78[0m
+[0;32mI (79289) TRAIL_LINK: System Heartbeat: 79[0m
+[0;32mI (80289) TRAIL_LINK: System Heartbeat: 80[0m
+[0;32mI (81289) TRAIL_LINK: System Heartbeat: 81[0m
+[0;32mI (82289) TRAIL_LINK: System Heartbeat: 82[0m
+[0;32mI (83289) TRAIL_LINK: System Heartbeat: 83[0m
+[0;32mI (84289) TRAIL_LINK: System Heartbeat: 84[0m
+[0;32mI (85289) TRAIL_LINK: System Heartbeat: 85[0m
+[0;32mI (86289) TRAIL_LINK: System Heartbeat: 86[0m
+[0;32mI (87289) TRAIL_LINK: System Heartbeat: 87[0m
+[0;32mI (88289) TRAIL_LINK: System Heartbeat: 88[0m
+[0;32mI (89289) TRAIL_LINK: System Heartbeat: 89[0m
+[0;32mI (90289) TRAIL_LINK: System Heartbeat: 90[0m
+[0;32mI (91289) TRAIL_LINK: System Heartbeat: 91[0m
+[0;32mI (92289) TRAIL_LINK: System Heartbeat: 92[0m
+[0;32mI (93289) TRAIL_LINK: System Heartbeat: 93[0m
+[0;32mI (94289) TRAIL_LINK: System Heartbeat: 94[0m
+[0;32mI (95289) TRAIL_LINK: System Heartbeat: 95[0m
+[0;32mI (96289) TRAIL_LINK: System Heartbeat: 96[0m
+[0;32mI (97289) TRAIL_LINK: System Heartbeat: 97[0m
+[0;32mI (98289) TRAIL_LINK: System Heartbeat: 98[0m
+[0;32mI (99289) TRAIL_LINK: System Heartbeat: 99[0m
+[0;32mI (100289) TRAIL_LINK: System Heartbeat: 100[0m
+[0;32mI (101289) TRAIL_LINK: System Heartbeat: 101[0m
+[0;32mI (102289) TRAIL_LINK: System Heartbeat: 102[0m
+[0;32mI (103289) TRAIL_LINK: System Heartbeat: 103[0m
+[0;32mI (104289) TRAIL_LINK: System Heartbeat: 104[0m
+[0;32mI (105289) TRAIL_LINK: System Heartbeat: 105[0m
+[0;32mI (106289) TRAIL_LINK: System Heartbeat: 106[0m
+[0;32mI (107289) TRAIL_LINK: System Heartbeat: 107[0m
+[0;32mI (108289) TRAIL_LINK: System Heartbeat: 108[0m
+���������������������������������������������������������������� (109289) TRAIL_LINK: System Heartbeat: 109
+[0;32mI (110289) TRAIL_LINK: System Heartbeat: 110[0m
+[0;32mI (111289) TRAIL_LINK: System Heartbeat: 111[0m
+[0;32mI (112289) TRAIL_LINK: System Heartbeat: 112[0m
+[0;32mI (113289) TRAIL_LINK: System Heartbeat: 113[0m
+[0;32mI (114289) TRAIL_LINK: System Heartbeat: 114[0m
+[0;32mI (115289) TRAIL_LINK: System Heartbeat: 115[0m
+[0;32mI (116289) TRAIL_LINK: System Heartbeat: 116[0m
+[0;32mI (117289) TRAIL_LINK: System Heartbeat: 117[0m
+[0;32mI (118289) TRAIL_LINK: System Heartbeat: 118[0m
+[0;32mI (119289) TRAIL_LINK: System Heartbeat: 119[0m
+[0;32mI (120289) TRAIL_LINK: System Heartbeat: 120[0m
+[0;32mI (121289) TRAIL_LINK: System Heartbeat: 121[0m
+[0;32mI (122289) TRAIL_LINK: System Heartbeat: 122[0m
+[0;32mI (123289) TRAIL_LINK: System Heartbeat: 123[0m
+[0;32mI (124289) TRAIL_LINK: System Heartbeat: 124[0m
+[0;32mI (125289) TRAIL_LINK: System Heartbeat: 125[0m
+[0;32mI (126289) TRAIL_LINK: System Heartbeat: 126[0m
+[0;32mI (127289) TRAIL_LINK: System Heartbeat: 127[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6100
+load:0x40078000,len:15776
+ho 0 tail 12 room 4
+load:0x40080400,len:3944
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec 31 2026 12:02:06[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (30) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (34) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (50) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (57) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (63) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (70) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=08acch ( 35532) map[0m
+[0;32mI (90) esp_image: segment 1: paddr=00018af4 vaddr=3ffb0000 size=02b0ch ( 11020) load[0m
+[0;32mI (95) esp_image: segment 2: paddr=0001b608 vaddr=40080000 size=04a10h ( 18960) load[0m
+[0;32mI (103) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=0c9c0h ( 51648) map[0m
+[0;32mI (121) esp_image: segment 4: paddr=0002c9e8 vaddr=40084a10 size=062c8h ( 25288) load[0m
+[0;32mI (132) esp_image: segment 5: paddr=00032cb8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (138) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (146) cpu_start: Multicore app[0m
+[0;32mI (154) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (154) cpu_start: Pro cpu start user code[0m
+[0;32mI (154) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (156) app_init: Application information:[0m
+[0;32mI (160) app_init: Project name:     ESP32_Primary[0m
+[0;32mI (164) app_init: App version:      b8e3636[0m
+[0;32mI (168) app_init: Compile time:     Dec 31 2026 12:01:12[0m
+[0;32mI (173) app_init: ELF file SHA256:  19c254fd5...[0m
+[0;32mI (177) app_init: ESP-IDF:          v6.1.1[0m
+[0;32mI (181) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (185) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (189) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (193) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (199) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (204) heap_init: At 3FFB3548 len 0002CAB8 (178 KiB): DRAM[0m
+[0;32mI (209) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (215) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (220) heap_init: At 4008ACD8 len 00015328 (84 KiB): IRAM[0m
+[0;33mW (227) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (239) spi_flash: detected chip: generic[0m
+[0;32mI (242) spi_flash: flash io: dio[0m
+[0;33mW (245) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (259) main_task: Started on CPU0[0m
+[0;32mI (259) main_task: Calling app_main()[0m
+[0;32mI (259) TRAIL_LINK: ================================[0m
+[0;32mI (269) TRAIL_LINK: ZYNEX VENTURES[0m
+[0;32mI (269) TRAIL_LINK: TRAIL-LINK Lighting Controller[0m
+[0;32mI (269) TRAIL_LINK: Firmware Version: 0.0.1[0m
+[0;32mI (279) TRAIL_LINK: Primary MCU: ESP32[0m
+[0;32mI (279) TRAIL_LINK: System Initialization Complete[0m
+[0;32mI (279) TRAIL_LINK: ================================[0m
+[0;32mI (289) TRAIL_LINK: System Heartbeat: 0[0m
+[0;32mI (1289) TRAIL_LINK: System Heartbeat: 1[0m
+[0;32mI (2289) TRAIL_LINK: System Heartbeat: 2[0m
+[0;32mI (3289) TRAIL_LINK: System Heartbeat: 3[0m
+[0;32mI (4289) TRAIL_LINK: System Heartbeat: 4[0m
+[0;32mI (5289) TRAIL_LINK: System Heartbeat: 5[0m
+[0;32mI (6289) TRAIL_LINK: System Heartbeat: 6[0m
+[0;32mI (7289) TRAIL_LINK: System Heartbeat: 7[0m
+[0;32mI (8289) TRAIL_LINK: System Heartbeat: 8[0m
+[0;32mI (9289) TRAIL_LINK: System Heartbeat: 9[0m

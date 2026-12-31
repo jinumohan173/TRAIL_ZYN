@@ -1,0 +1,2 @@
+source D:/Trail_link/TRAIL_ZYN/ESP32_Primary/build/bootloader/gdbinit/symbols
+source D:/Trail_link/TRAIL_ZYN/ESP32_Primary/build/bootloader/gdbinit/connect
